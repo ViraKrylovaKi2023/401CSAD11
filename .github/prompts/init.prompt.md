@@ -1,5 +1,5 @@
 ---
-mode: agent
+agent: build-engineer
 description: Оркестратор — повний сценарій git-init → create-project → create-build → create-actions → check.
 ---
 

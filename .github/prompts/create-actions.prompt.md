@@ -1,5 +1,5 @@
 ---
-mode: agent
+agent: build-engineer
 description: Створити CI workflow GitHub Actions (Windows, Linux, macOS) через skill github-actions.
 ---
 

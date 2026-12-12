@@ -1,5 +1,5 @@
 ---
-mode: agent
+agent: build-engineer
 description: Створити конфігурацію складання Maven, тестову функцію, юніт-тест і ci-скрипти через skill build-and-test.
 ---
 

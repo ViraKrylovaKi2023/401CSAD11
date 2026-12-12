@@ -1,5 +1,5 @@
 ---
-mode: agent
+agent: build-engineer
 description: Перевірити структуру, конфігурацію, складання, тести та YAML workflow. Нічого не змінює.
 ---
 

@@ -1,5 +1,5 @@
 ---
-mode: agent
+agent: build-engineer
 description: Створити початковий Hello World-проєкт на Java через skill project-scaffold.
 ---
 

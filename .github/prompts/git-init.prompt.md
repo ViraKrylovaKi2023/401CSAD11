@@ -1,5 +1,5 @@
 ---
-mode: agent
+agent: build-engineer
 description: Перевірити Git-репозиторій, створити/оновити .gitignore, показати стан Git.
 ---
 
