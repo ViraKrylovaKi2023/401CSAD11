@@ -1,0 +1,23 @@
+# Каталоги складання
+build/
+target/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Секрети та локальні налаштування
+.env
+*.key
+*.pem
+secrets.*
+
+# Логи локального запуску
+*.log
